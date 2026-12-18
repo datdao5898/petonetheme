@@ -213,14 +213,14 @@
           "type": "tab",
           "settings": {
             "label": "Litter boxes",
-            "collection": "water-fountains"
+            "collection": "may-loc-nuoc-cho-meo"
           }
         },
         "c3": {
           "type": "tab",
           "settings": {
             "label": "Fountains",
-            "collection": "feeders"
+            "collection": "may-cho-meo-an-tu-dong"
           }
         },
         "c4": {
